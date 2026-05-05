@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: #080808;
+    color: #F6F2EA;
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: rgba(200, 161, 90, 0.35);
+    color: #F6F2EA;
+  }
+
+  select {
+    color-scheme: dark;
+    background-color: #080808;
+    color: #F6F2EA;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3e%3cpath fill='none' stroke='%23C8A15A' stroke-width='1.2' d='M1 1l4 4 4-4'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.85rem center;
+    background-size: 0.65rem auto;
+    padding-right: 2.25rem;
+  }
+
+  select:focus {
+    outline: none;
+    border-color: #C8A15A;
+  }
+
+  select option,
+  select optgroup {
+    background-color: #080808;
+    color: #F6F2EA;
+  }
+
+  select option:checked {
+    background-color: #123C2C;
+    color: #F6F2EA;
+  }
+
+  select option:hover,
+  select option:focus {
+    background-color: rgba(200, 161, 90, 0.15);
+    color: #F6F2EA;
+  }
+}
+
+@layer components {
+  .editorial-eyebrow {
+    @apply text-[11px] uppercase tracking-editorial text-editorial;
+  }
+
+  .editorial-divider {
+    @apply h-px w-full bg-gold-line;
+  }
+
+  .editorial-card {
+    @apply rounded-sm border border-bone/10 bg-ink/40 backdrop-blur-sm;
+  }
+
+  .editorial-card-padded {
+    @apply editorial-card p-6;
+  }
+}
